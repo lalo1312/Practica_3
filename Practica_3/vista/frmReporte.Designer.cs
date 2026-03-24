@@ -29,6 +29,10 @@
         private void InitializeComponent()
         {
             splitContainer1 = new SplitContainer();
+            btnBuscar = new Button();
+            label1 = new Label();
+            txtNumControl = new TextBox();
+            btnTodas = new Button();
             Asistencias = new Label();
             dtpFecha = new DateTimePicker();
             label5 = new Label();
@@ -50,6 +54,10 @@
             // 
             // splitContainer1.Panel1
             // 
+            splitContainer1.Panel1.Controls.Add(btnBuscar);
+            splitContainer1.Panel1.Controls.Add(label1);
+            splitContainer1.Panel1.Controls.Add(txtNumControl);
+            splitContainer1.Panel1.Controls.Add(btnTodas);
             splitContainer1.Panel1.Controls.Add(Asistencias);
             splitContainer1.Panel1.Controls.Add(dtpFecha);
             splitContainer1.Panel1.Controls.Add(label5);
@@ -62,11 +70,49 @@
             splitContainer1.SplitterDistance = 82;
             splitContainer1.TabIndex = 0;
             // 
+            // btnBuscar
+            // 
+            btnBuscar.Location = new Point(628, 25);
+            btnBuscar.Name = "btnBuscar";
+            btnBuscar.Size = new Size(145, 27);
+            btnBuscar.TabIndex = 20;
+            btnBuscar.Text = "Buscar Alumno";
+            btnBuscar.UseVisualStyleBackColor = true;
+            btnBuscar.Click += btnBuscar_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Arial Narrow", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(381, 29);
+            label1.Name = "label1";
+            label1.Size = new Size(41, 22);
+            label1.TabIndex = 19;
+            label1.Text = "Num";
+            // 
+            // txtNumControl
+            // 
+            txtNumControl.Location = new Point(437, 25);
+            txtNumControl.Name = "txtNumControl";
+            txtNumControl.Size = new Size(176, 27);
+            txtNumControl.TabIndex = 18;
+            txtNumControl.TextChanged += txtNumControl_TextChanged;
+            // 
+            // btnTodas
+            // 
+            btnTodas.Location = new Point(184, 45);
+            btnTodas.Name = "btnTodas";
+            btnTodas.Size = new Size(128, 29);
+            btnTodas.TabIndex = 17;
+            btnTodas.Text = "Asistencias";
+            btnTodas.UseVisualStyleBackColor = true;
+            btnTodas.Click += btnTodas_Click;
+            // 
             // Asistencias
             // 
             Asistencias.AutoSize = true;
             Asistencias.Font = new Font("Arial Narrow", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Asistencias.Location = new Point(124, 26);
+            Asistencias.Location = new Point(99, 15);
             Asistencias.Name = "Asistencias";
             Asistencias.Size = new Size(50, 22);
             Asistencias.TabIndex = 15;
@@ -74,10 +120,11 @@
             // 
             // dtpFecha
             // 
-            dtpFecha.Location = new Point(180, 23);
+            dtpFecha.Location = new Point(155, 12);
             dtpFecha.Name = "dtpFecha";
             dtpFecha.Size = new Size(194, 27);
             dtpFecha.TabIndex = 16;
+            dtpFecha.ValueChanged += dtpFecha_ValueChanged;
             // 
             // label5
             // 
@@ -139,5 +186,9 @@
         private DataGridView dgvAlumnos;
         private Label Asistencias;
         private DateTimePicker dtpFecha;
+        private Button btnBuscar;
+        private Label label1;
+        private TextBox txtNumControl;
+        private Button btnTodas;
     }
 }
